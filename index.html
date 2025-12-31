@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NetBridge - Expert professional networking solutions, platform development, and connection tools for businesses worldwide.">
+    <title>NetBridge - Professional Networking Solutions</title>
+    <link rel="stylesheet" href="NetBridge - style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo" aria-label="NetBridge Home">
+                    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                        <path d="M5 20 L15 10 L25 20 L35 10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="5" cy="20" r="3" fill="currentColor"/>
+                        <circle cx="15" cy="10" r="3" fill="currentColor"/>
+                        <circle cx="25" cy="20" r="3" fill="currentColor"/>
+                        <circle cx="35" cy="10" r="3" fill="currentColor"/>
+                    </svg>
+                    <span>NetBridge</span>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#case-studies">Case Studies</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#contact" class="cta-button">Let's Talk</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 id="hero-heading" class="hero-title">Let's build your networking empire and connections</h1>
+                        <p class="hero-description">NetBridge is your expert partner for professional networking solutions. We help our clients expand their reach through better connections, stronger networks, and accelerated growth.</p>
+                        <a href="#contact" class="cta-button cta-large">Let's talk</a>
+                    </div>
+                    
+                    <div class="hero-images">
+                        <div class="team-photo photo-1" data-aos="fade-up" data-aos-delay="100">
+                            <img src="team1.jpg" alt="NetBridge team member" loading="lazy">
+                        </div>
+                        <div class="team-photo photo-2" data-aos="fade-up" data-aos-delay="200">
+                            <img src="team2.jpg" alt="NetBridge team member" loading="lazy">
+                        </div>
+                        <div class="team-photo photo-3" data-aos="fade-up" data-aos-delay="300">
+                            <img src="team3.jpg" alt="NetBridge team member" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-gradient"></div>
+        </section>
+
+        <section class="featured-case-study" data-aos="fade-up">
+            <div class="container">
+                <div class="section-label">
+                    <svg width="60" height="2" viewBox="0 0 60 2" aria-hidden="true">
+                        <line x1="0" y1="1" x2="60" y2="1" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    Featured case study
+                    <svg width="60" height="2" viewBox="0 0 60 2" aria-hidden="true">
+                        <line x1="0" y1="1" x2="60" y2="1" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                
+                <div class="case-study-content">
+                    <div class="phone-mockups">
+                        <div class="phone phone-1" data-aos="fade-right" data-aos-delay="100">
+                            <div class="phone-frame">
+                                <img src="features-image/phone-screen-3.jpg" alt="LinkedPro app interface - Dashboard" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="phone phone-2" data-aos="fade-right" data-aos-delay="200">
+                            <div class="phone-frame">
+                                <img src="features-image/phone-screen-2.jpg" alt="LinkedPro app interface - Connections" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="phone phone-3" data-aos="fade-right" data-aos-delay="300">
+                            <div class="phone-frame">
+                                <img src="features-image/phone-screen-1.jpg" alt="LinkedPro app interface - Messages" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-study-info" data-aos="fade-left">
+                        <h2 class="case-study-title">LinkedPro</h2>
+                        
+                        <div class="tags">
+                            <span class="tag">Platform Development</span>
+                            <span class="tag">UI/UX Design</span>
+                            <span class="tag">Mobile App</span>
+                        </div>
+                        
+                        <p class="case-study-description">How NetBridge delivered a multi-platform networking solution while accelerating user growth by 10x.</p>
+                        
+                        <a href="#" class="link-arrow">Read about how we helped LinkedPro</a>
+                        
+                        <blockquote class="testimonial">
+                            <p>"We've had eight to ten times improvement in our connection rate over a year, and that pace only looks to continue to accelerate. It's night and day in terms of what we're able to deliver."</p>
+                            <footer class="testimonial-author">
+                                <img src="short-image/testimonial-1.jpg" alt="Sarah Johnson, Head of Product at LinkedPro" loading="lazy">
+                                <div>
+                                    <strong>Sarah Johnson</strong>
+                                    <span>Head of Product, LinkedPro</span>
+                                </div>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-eyebrow">Our services</h2>
+                    <h3 class="section-title">Your expert partners for building networking solutions</h3>
+                </div>
+                
+                <p class="services-intro">Benefit from over 15 years of experience building successful networking platforms. Whether you're a startup with a new idea, a business owner looking to expand connections, or somewhere in between, NetBridge can help you solve meaningful problems with a connection-first approach.</p>
+                
+                <a href="#" class="link-arrow">Learn more about our services</a>
+                
+                <div class="services-list">
+                    <h4>For every stage of your business</h4>
+                    <ul>
+                        <li><a href="#">Network Infrastructure Development</a></li>
+                        <li><a href="#">Professional Networking Platforms</a></li>
+                        <li><a href="#">Business Connection Tools</a></li>
+                        <li><a href="#">Social Networking Solutions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="clients" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-eyebrow">Over 500+ successful connections</h2>
+                    <h3 class="section-title">Our Clients</h3>
+                </div>
+                
+                <p class="clients-intro">We are proud to partner with clients of all stages, sizes and industries on meaningful networking solutions.</p>
+                
+                <a href="#case-studies" class="link-arrow">Here are their stories</a>
+                
+                <div class="client-logos">
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="50">Company A</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="100">Company B</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="150">Company C</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="200">Company D</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="250">Company E</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="300">Company F</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="350">Company G</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="400">Company H</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="50">Company I</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="100">Company J</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="150">Company K</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="200">Company L</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="250">Company M</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="300">Company N</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="350">Company O</div>
+                    <div class="logo-item" data-aos="zoom-in" data-aos-delay="400">Company P</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-highlight" data-aos="fade-up">
+            <div class="container">
+                <div class="highlight-content">
+                    <div class="highlight-visual">
+                        <svg width="400" height="400" viewBox="0 0 400 400" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0099cc;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="200" r="100" fill="none" stroke="url(#grad1)" stroke-width="3" opacity="0.3"/>
+                            <circle cx="200" cy="200" r="7" fill="#00d4ff" class="pulse"/>
+                            <circle cx="300" cy="130" r="7" fill="#00d4ff" class="pulse" style="animation-delay: 0.2s"/>
+                            <circle cx="100" cy="130" r="7" fill="#00d4ff" class="pulse" style="animation-delay: 0.4s"/>
+                            <circle cx="300" cy="270" r="7" fill="#00d4ff" class="pulse" style="animation-delay: 0.6s"/>
+                            <circle cx="100" cy="270" r="7" fill="#00d4ff" class="pulse" style="animation-delay: 0.8s"/>
+                            <line x1="200" y1="200" x2="300" y2="130" stroke="#00d4ff" stroke-width="2" opacity="0.5" class="connection-line"/>
+                            <line x1="200" y1="200" x2="100" y2="130" stroke="#00d4ff" stroke-width="2" opacity="0.5" class="connection-line"/>
+                            <line x1="200" y1="200" x2="300" y2="270" stroke="#00d4ff" stroke-width="2" opacity="0.5" class="connection-line"/>
+                            <line x1="200" y1="200" x2="100" y2="270" stroke="#00d4ff" stroke-width="2" opacity="0.5" class="connection-line"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="highlight-text">
+                        <div class="section-label">Service Highlight</div>
+                        <h2 class="highlight-title">Expand your network with AI-Powered Connections</h2>
+                        <p class="highlight-description">Reimagine your company's future by developing your own custom AI-powered networking applications. NetBridge can help you find opportunities to leverage artificial intelligence to streamline connection workflows and stay ahead of the competition.</p>
+                        <a href="#" class="link-arrow">Drive innovation with AI Networking</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-studies" id="case-studies" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-eyebrow">Client Success</h2>
+                    <h3 class="section-title">Positive outcomes for hundreds of networking projects like yours</h3>
+                </div>
+                
+                <div class="case-study-grid">
+                    <article class="case-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="case-card-image">
+                            <img src="showcase-image/case-study-1.jpg" alt="Corporate Connect Platform" loading="lazy">
+                            <div class="case-card-overlay"></div>
+                        </div>
+                        <div class="case-card-content">
+                            <h4>Corporate Connect</h4>
+                            <p>Building an enterprise networking platform to inspire the next generation of business leaders.</p>
+                            <a href="#" class="case-card-link" aria-label="Read more about Corporate Connect"></a>
+                        </div>
+                    </article>
+                    
+                    <article class="case-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="case-card-image">
+                            <img src="showcase-image/case-study-2.jpg" alt="EventLink Platform" loading="lazy">
+                            <div class="case-card-overlay"></div>
+                        </div>
+                        <div class="case-card-content">
+                            <h4>EventLink</h4>
+                            <p>Transforming event experiences with AI-powered attendee matching and connection tools.</p>
+                            <a href="#" class="case-card-link" aria-label="Read more about EventLink"></a>
+                        </div>
+                    </article>
+                    
+                    <article class="case-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="case-card-image">
+                            <img src="showcase-image/case-study-3.jpg" alt="BizBridge Platform" loading="lazy">
+                            <div class="case-card-overlay"></div>
+                        </div>
+                        <div class="case-card-content">
+                            <h4>BizBridge</h4>
+                            <p>Creating a scalable, multi-platform solution for B2B networking and deal flow.</p>
+                            <a href="#" class="case-card-link" aria-label="Read more about BizBridge"></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial-section" data-aos="fade-up">
+            <div class="container">
+                <blockquote class="large-testimonial">
+                    <svg class="quote-icon" width="60" height="60" viewBox="0 0 60 60" aria-hidden="true">
+                        <text x="10" y="50" font-size="60" fill="#00d4ff" opacity="0.2">"</text>
+                    </svg>
+                    <p>We were so impressed by how collaborative and organized NetBridge's cross-functional team was. They were able to work through unexpected challenges with strategic focus. That remained consistent throughout our six-month engagement.</p>
+                    <footer class="testimonial-author">
+                        <img src="short-image/testimonial-2.jpg" alt="Michael Chen, CTO at Corporate Connect" loading="lazy">
+                        <div>
+                            <strong>Michael Chen</strong>
+                            <span>CTO, Corporate Connect</span>
+                        </div>
+                    </footer>
+                </blockquote>
+                <a href="#" class="link-arrow">Read the Corporate Connect case study</a>
+            </div>
+        </section>
+
+        <section class="company" data-aos="fade-up">
+            <div class="container">
+                <div class="company-content">
+                    <div class="company-visual">
+                        <svg width="400" height="400" viewBox="0 0 400 400" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:0.8" />
+                                    <stop offset="100%" style="stop-color:#a855f7;stop-opacity:0.8" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="200" r="120" fill="url(#grad2)" opacity="0.3" class="float"/>
+                            <circle cx="160" cy="160" r="18" fill="#7c3aed" class="pulse" style="animation-delay: 0.3s"/>
+                            <circle cx="240" cy="160" r="18" fill="#7c3aed" class="pulse" style="animation-delay: 0.6s"/>
+                            <circle cx="200" cy="240" r="18" fill="#7c3aed" class="pulse" style="animation-delay: 0.9s"/>
+                            <path d="M 200 200 L 200 100 M 185 115 L 200 100 L 215 115" stroke="#7c3aed" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="company-text">
+                        <div class="section-label">Our company</div>
+                        <h2 class="company-title">Connection-driven teams</h2>
+                        <p class="company-description">Our team is driven by our purpose and values; we continually improve our process, do our best work in strong partnerships with you, and transparently share how we work. We now have teammates located throughout North America, Europe, and Asia enabling us to take on networking projects around the world.</p>
+                        <a href="#" class="link-arrow">Learn more about our company</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources" id="resources" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-eyebrow">Resources for Networkers, Developers, and Leaders</h2>
+                    <h3 class="section-title">Reap the rewards of everything we've learned while building successful networking platforms</h3>
+                </div>
+                
+                <div class="resource-grid">
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="100">
+                        <h4>Network Leadership</h4>
+                        <p>A quick-library to help your team level up networking processes and decision-making.</p>
+                        <a href="#" class="link-arrow">Dive into our resources</a>
+                    </article>
+                    
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Connection Sprint Guide</h4>
+                        <p>Our guide to conducting and facilitating Network Building Sprints.</p>
+                        <a href="#" class="link-arrow">Start your sprint</a>
+                    </article>
+                    
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Network Academy</h4>
+                        <p>Become an experienced networking professional and expand your connections.</p>
+                        <a href="#" class="link-arrow">Learn from the experts</a>
+                    </article>
+                    
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="100">
+                        <h4>Our Playbook</h4>
+                        <p>Our documented approach to making successful networking platforms and tools.</p>
+                        <a href="#" class="link-arrow">Discover a better way</a>
+                    </article>
+                    
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Our Blog</h4>
+                        <p>The latest networking, development, and connection tools, techniques and more.</p>
+                        <a href="#" class="link-arrow">Stay current on best practices</a>
+                    </article>
+                    
+                    <article class="resource-card" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Connection Builder Podcast</h4>
+                        <p>A podcast about the design, development, and business of great networking platforms.</p>
+                        <a href="#" class="link-arrow">Listen and subscribe</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta" data-aos="fade-up">
+            <div class="container">
+                <h2 class="final-cta-title">What does success look like for your networking project?</h2>
+                <a href="#contact" class="cta-button cta-large">Let's chat</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="NetBridge Home">
+                        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="M5 20 L15 10 L25 20 L35 10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="5" cy="20" r="3" fill="currentColor"/>
+                            <circle cx="15" cy="10" r="3" fill="currentColor"/>
+                            <circle cx="25" cy="20" r="3" fill="currentColor"/>
+                            <circle cx="35" cy="10" r="3" fill="currentColor"/>
+                        </svg>
+                        <span>NetBridge</span>
+                    </a>
+                </div>
+                
+                <nav class="footer-links" aria-label="Footer navigation">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Platform Development</a></li>
+                            <li><a href="#">Network Infrastructure</a></li>
+                            <li><a href="#">AI Networking</a></li>
+                            <li><a href="#">Consultation</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Our Values</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Case Studies</a></li>
+                            <li><a href="#">Podcast</a></li>
+                            <li><a href="#">Academy</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">LinkedIn</a></li>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">GitHub</a></li>
+                            <li><a href="#">YouTube</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 NetBridge, inc. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="NetBridge - script.js"></script>
+</body>
+</html>
